@@ -1,0 +1,45 @@
+Harbor Reproducibility Record
+Generated: 2026-11-27
+Workspace: tasks/reconcile-bug
+
+Current task-file SHA-256 hashes
+Paths below are relative to tasks/reconcile-bug. Hashes were calculated from
+the current workspace contents; they are not per-run archived file hashes.
+
+environment/Dockerfile
+  9213180d079b85314a6cfe11e4fc6cb5e34871dda143f30bc7940d5899213a30
+environment/reconcile.py
+  1d1663d22dfcad54c697c7730f54f7ddb279899fbee648624b4eb83f722e1eaa
+instruction.md
+  84a590fb5f6e4ee182a7e582f8f085fa4ca61cfbea329a7bdea534f2ebf19a4c
+solution/solve.sh
+  661f5a46cc990fd571ec8bd9c351298d6ba0c54939371534b1a915087cb49249
+task.toml
+  6082c9e67631fe4d69fb5c305dc3ce1251ee4fe257acc75335989fcd8ea2d5a5
+tests/test.sh
+  5714265c877af9f16f019d55f121e218ffcdf28a4f9f01c32ffce7ac3af8d0e4
+tests/test_state.py
+  09effbc299ec3b8a967503a554cba8469e6b0fd04a0b61778c16ce10be452aea
+
+Recorded Harbor jobs
+
+Baseline
+  Job: 2026-11-27__15-43-45
+  Job ID: c5da7c4a-a4b7-4c34-8882-ec148fc136d2
+  Task checksum: 148147ab8800349a51c86a3dfe9356d320080f261dfb81b15b7f09d2ba006091
+  Trials: 3 completed, 0 errors
+  Rewards: 0, 1, 1
+  Mean reward: 0.6666666666666666
+  Pass rate: 2/3 (66.7%)
+  Passing trials: reconcile-bug__M7wBhsF, reconcile-bug__5KsGrs3
+  Failing trial: reconcile-bug__LFEasXZ
+
+Ablation (CLI stderr requirement clarified in instruction.md)
+  Job: 2026-11-27__16-24-27
+  Job ID: 3beb4cab-3932-47f5-a1d2-d40c8515cf85
+  Task checksum: 87dbec175899b38b3330021fb865e7b8ecc2666240723804082333027c7c4769
+  Trials: 3 completed, 0 errors
+  Rewards: 1, 1, 1
+  Mean reward: 1.0
+  Pass rate: 3/3 (100%)
+  Passing trials: reconcile-bug__E52Pe4A, reconcile-bug__eLyf9q3, reconcile-bug__hfskFty

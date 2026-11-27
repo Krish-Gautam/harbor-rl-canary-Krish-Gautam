@@ -1,0 +1,46 @@
+{
+    "schema_version": 1,
+    "id": "c5da7c4a-a4b7-4c34-8882-ec148fc136d2",
+    "started_at": "2026-11-27T15:43:53.294161",
+    "updated_at": "2026-11-27T15:51:04.272885",
+    "finished_at": "2026-11-27T15:51:04.272885",
+    "n_total_trials": 3,
+    "stats": {
+        "n_completed_trials": 3,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "terminus-2__openrouter/free__adhoc": {
+                "n_trials": 3,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.6666666666666666
+                    }
+                ],
+                "pass_at_k": {
+                    "2": 1.0
+                },
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "reconcile-bug__LFEasXZ"
+                        ],
+                        "1.0": [
+                            "reconcile-bug__M7wBhsF",
+                            "reconcile-bug__5KsGrs3"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": 70726,
+        "n_cache_tokens": 11024,
+        "n_output_tokens": 16395,
+        "cost_usd": null
+    }
+}

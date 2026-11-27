@@ -1,0 +1,180 @@
+{
+    "schema_version": 1,
+    "id": "fb15a5d9-4123-400d-be9b-d57de768ce13",
+    "task_name": "harbor/reconcile-bug",
+    "trial_name": "reconcile-bug__hfskFty",
+    "trial_uri": "file:///C:/harbor-rl-canary-Krish-Gautam/jobs/2026-11-27__16-24-27/reconcile-bug__hfskFty",
+    "task_id": {
+        "path": "tasks\\reconcile-bug"
+    },
+    "source": null,
+    "task_checksum": "87dbec175899b38b3330021fb865e7b8ecc2666240723804082333027c7c4769",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": "tasks\\reconcile-bug",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "reconcile-bug__hfskFty",
+        "trials_dir": "jobs\\2026-11-27__16-24-27",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "terminus-2",
+            "import_path": null,
+            "model_name": "openrouter/openrouter/free",
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "api_base": "https://openrouter.ai/api/v1"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "3beb4cab-3932-47f5-a1d2-d40c8515cf85",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "terminus-2",
+        "version": "2.0.0",
+        "model_info": {
+            "name": "openrouter/free",
+            "provider": "openrouter"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 47646,
+        "n_cache_tokens": 11600,
+        "n_output_tokens": 16921,
+        "cost_usd": null,
+        "model_usage": {
+            "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
+                "n_input_tokens": 15769,
+                "n_cache_tokens": 5712,
+                "n_output_tokens": 1219,
+                "cost_usd": null
+            },
+            "nvidia/nemotron-3.5-super-vl:free": {
+                "n_input_tokens": 1680,
+                "n_cache_tokens": 0,
+                "n_output_tokens": 1096,
+                "cost_usd": null
+            },
+            "recursive/flint-v1.0:free": {
+                "n_input_tokens": 2745,
+                "n_cache_tokens": 0,
+                "n_output_tokens": 960,
+                "cost_usd": null
+            },
+            "nvidia/nemotron-3.5-lightning:free": {
+                "n_input_tokens": 5420,
+                "n_cache_tokens": 0,
+                "n_output_tokens": 1482,
+                "cost_usd": null
+            },
+            "liquid/lfm-3-1.7b:free": {
+                "n_input_tokens": 15550,
+                "n_cache_tokens": 5888,
+                "n_output_tokens": 1508,
+                "cost_usd": null
+            },
+            "baidu/ernie-5.5-flash-preview:free": {
+                "n_input_tokens": 6482,
+                "n_cache_tokens": 0,
+                "n_output_tokens": 10656,
+                "cost_usd": null
+            }
+        },
+        "rollout_details": [],
+        "metadata": {
+            "n_episodes": 9,
+            "api_request_times_msec": [
+                2429.741621017456,
+                10843.53256225586,
+                14419.626235961914,
+                6154.540061950684,
+                7690.8464431762695,
+                6649.279594421387,
+                41886.00420951843,
+                5655.078172683716,
+                4412.774085998535
+            ],
+            "summarization_count": 0
+        }
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "verifier_environment_mode": "shared",
+    "exception_info": null,
+    "started_at": "2026-11-27T10:57:15.491596Z",
+    "finished_at": "2026-11-27T10:59:55.403900Z",
+    "environment_setup": {
+        "started_at": "2026-11-27T10:57:15.510809Z",
+        "finished_at": "2026-11-27T10:57:22.040679Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-11-27T10:57:22.040710Z",
+        "finished_at": "2026-11-27T10:57:44.066567Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-11-27T10:57:44.066887Z",
+        "finished_at": "2026-11-27T10:59:48.883224Z"
+    },
+    "verifier": {
+        "started_at": "2026-11-27T10:59:50.550184Z",
+        "finished_at": "2026-11-27T10:59:53.095161Z"
+    },
+    "step_results": null,
+    "reward_valid": true
+}
